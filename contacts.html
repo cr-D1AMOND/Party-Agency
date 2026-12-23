@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Агентство Праздников</title>
+    <link rel="stylesheet" href="CSS/contacts.css">
+    <script src="js/contacts.js"></script>
+</head>
+<body>
+    <!-- Заголовок -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Агентство Праздников</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный раздел -->
+    <section class="contacts-hero">
+        <div class="container">
+            <div class="contacts-hero-content">
+                <h1>Свяжитесь с нами</h1>
+                <p>Мы всегда рады помочь в организации вашего праздника</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши контакты</h2>
+                <p>Выберите удобный способ связи с нами</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-details">
+                    <h3>Контактная информация</h3>
+                    
+                    <div class="contact-item">
+                        <h4>Адрес</h4>
+                        <p>г. Энгельс, ул. Христа, д. 7</p>
+                        <p>Время работы: Пн-Пт с 9:00 до 18:00</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>Телефон</h4>
+                        <p>+7 (000) 000-00-00</p>
+                        <p>+7 (000) 000-00-01</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>Электронная почта</h4>
+                        <p>info@prazdnik.ru</p>
+                        <p>booking@prazdnik.ru</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">VK</a>
+                        <a href="#" class="social-link">TG</a>
+                        <a href="#" class="social-link">IG</a>
+                        <a href="#" class="social-link">FB</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Отправить сообщение</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Электронная почта</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" placeholder="Опишите ваше мероприятие..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Как нас найти</h2>
+                <p>Мы находимся в центре города</p>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    Карта: г. Энгельс, ул. Христа, д. 7
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Часто задаваемые вопросы -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Часто задаваемые вопросы</h2>
+                <p>Ответы на популярные вопросы наших клиентов</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Как забронировать услугу?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Для бронирования услуги свяжитесь с нами по телефону, электронной почте или через форму обратной связи на сайте. Мы обсудим детали вашего мероприятия и подготовим индивидуальное предложение.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>За сколько времени нужно бронировать мероприятие?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Мы рекомендуем бронировать мероприятия за 2-4 недели для стандартных праздников и за 3-6 месяцев для свадеб и крупных корпоративных событий.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Можно ли изменить детали мероприятия после бронирования?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Да, мы всегда идем навстречу нашим клиентам. Изменения возможны в зависимости от сроков и доступности необходимых ресурсов.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Какие способы оплаты вы принимаете?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Мы принимаем наличные, банковские карты и безналичный расчет для юридических лиц.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Нижняя сноска -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Агентство Праздников</h3>
+                    <p>Организация незабываемых мероприятий с 2025 года</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="catalog.html">Дни рождения</a></li>
+                        <li><a href="catalog.html">Свадьбы</a></li>
+                        <li><a href="catalog.html">Корпоративы</a></li>
+                        <li><a href="catalog.html">Детские праздники</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Телефон: +7 (000) 000-00-00</li>
+                        <li>Email: info@prazdnik.ru</li>
+                        <li>Адрес: г. Энгельс, ул. Христа , д. 7</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Агентство Праздников. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Стрелочки -->
+    <div class="scroll-arrows">
+        <button class="scroll-btn hidden" id="scrollToTop" onclick="scrollToTop()" title="Наверх">
+            ↑
+        </button>
+        <button class="scroll-btn" id="scrollToBottom" onclick="scrollToBottom()" title="Вниз">
+            ↓
+        </button>
+    </div>
+</body>
+</html>

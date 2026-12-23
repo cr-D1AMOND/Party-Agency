@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог услуг - Агентство Праздников</title>
+    <link rel="stylesheet" href="CSS/catalog.css">
+    <script src="js/catalog.js"></script>
+</head>
+<body>
+    <!-- Заголовок -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Агентство Праздников</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Главный раздел каталога -->
+    <section class="catalog-hero">
+        <div class="container">
+            <div class="catalog-hero-content">
+                <h1>Каталог наших услуг</h1>
+                <p>Выберите подходящий вариант для вашего праздника</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Раздел каталога -->
+    <section class="catalog">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши предложения</h2>
+                <p>Мы предлагаем широкий спектр услуг для организации незабываемых мероприятий</p>
+            </div>
+            
+            <!-- Фильтры -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Все услуги</button>
+                <button class="filter-btn" data-filter="birthday">Дни рождения</button>
+                <button class="filter-btn" data-filter="wedding">Свадьбы</button>
+                <button class="filter-btn" data-filter="corporate">Корпоративы</button>
+                <button class="filter-btn" data-filter="children">Детские праздники</button>
+            </div>
+            
+            <!-- Сетка услуг -->
+            <div class="services-grid">
+                <!-- Услуга 1 -->
+                <div class="service-card" data-category="birthday">
+                    <div class="service-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=79fe3031aaad808317b19d62d7ce0ef5_l-4575666-images-thumbs&n=13" alt="День рождения для взрослых" class="active">
+                        <img src="https://img.freepik.com/free-photo/elderly-people-celebrating-their-birthday_23-2150260987.jpg?semt=ais_hybrid&w=740" alt="День рождения для взрослых">
+                        <img src="https://avatars.mds.yandex.net/i?id=b44eb1eddd2d16b7fdf3c6d86f6d8994_l-4866546-images-thumbs&n=13" alt="День рождения для взрослых">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Дни рождения</span>
+                        <h3>День рождения для взрослых</h3>
+                        <p>Организация праздника с учетом всех ваших пожеланий: от выбора места до развлекательной программы.</p>
+                        <div class="service-price">от 15 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <!-- Услуга 2 -->
+                <div class="service-card" data-category="wedding">
+                    <div class="service-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=1495bde9ce240e163f44de1658098522_l-5682623-images-thumbs&n=13" alt="Свадебная церемония" class="active">
+                        <img src="https://avatars.mds.yandex.net/i?id=4484cbd920cc3e3f57d1b5bacd3275c8_l-4957434-images-thumbs&n=13" alt="Свадебная церемония">
+                        <img src="https://i.wfolio.ru/x/D48ScH1DA6jxU_uSH-Or-C0cJClpP-QP/lEAL128xEMPGM2o_rKw_kMPHKR9vAJ80/K0RktdiJV91giNJP_n3kIPhHx5a2LORq/FNnAL8xArIVWvOeuToyDkJHwGNFY_cAH/cTPiFTRuRhkKrz0fLojCNA.jpg" alt="Свадебная церемония">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Свадьбы</span>
+                        <h3>Свадебная церемония "Под ключ"</h3>
+                        <p>Полная организация свадьбы: от выбора места и оформления до развлекательной программы и фотографа.</p>
+                        <div class="service-price">от 50 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <!-- Услуга 3 -->
+                <div class="service-card" data-category="corporate">
+                    <div class="service-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=33bf300699050203fbecc96d7f1952cb_l-3449022-images-thumbs&n=13" alt="Корпоративное мероприятие" class="active">
+                        <img src="https://avatars.mds.yandex.net/i?id=1145e62ebe23977fd00af9bf6783b401_l-10119783-images-thumbs&n=13" alt="Корпоративное мероприятие">
+                        <img src="https://avatars.mds.yandex.net/i?id=e9f29ca076642cca15316e46b5e9d67f_l-9198382-images-thumbs&n=13" alt="Корпоративное мероприятие">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Корпоративы</span>
+                        <h3>Корпоративный праздник</h3>
+                        <p>Организация корпоративных мероприятий любого масштаба: от небольших встреч до масштабных праздников.</p>
+                        <div class="service-price">от 25 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+                <!-- Услуга 4 -->
+                <div class="service-card" data-category="children">
+                    <div class="service-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=90ecd04464bd065fe8eb3bfbc57cada7_l-5236434-images-thumbs&n=13" alt="Детский праздник" class="active">
+                        <img src="https://avatars.mds.yandex.net/i?id=2c5f520452a242368df66db371db71aa_l-4937686-images-thumbs&n=13" alt="Детский праздник">
+                        <img src="https://avatars.mds.yandex.net/i?id=794e898fcc7e6d84ac855d69ae5c8e4e_l-12542766-images-thumbs&n=13" alt="Детский праздник">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Детские праздники</span>
+                        <h3>Детский день рождения</h3>
+                        <p>Волшебный праздник для вашего ребенка с аниматорами, играми и тематическим оформлением.</p>
+                        <div class="service-price">от 10 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <!-- Услуга 5 -->
+                <div class="service-card" data-category="birthday">
+                    <div class="service-image">
+                        <img src="https://avatars.mds.yandex.net/i?id=d093972d21f6eb2ae27274505dd74f67_l-5216291-images-thumbs&n=13" alt="Тематическая вечеринка" class="active">
+                        <img src="https://avatars.mds.yandex.net/i?id=b6c11903f4ef5793d27490b5175434aa_l-8196573-images-thumbs&n=13" alt="Тематическая вечеринка">
+                        <img src="https://avatars.mds.yandex.net/i?id=2fbeb5979109ff90027f2290339be640_sr-4407454-images-thumbs&n=13" alt="Тематическая вечеринка">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Дни рождения</span>
+                        <h3>Тематическая вечеринка</h3>
+                        <p>Организация дня рождения в определенной тематике с соответствующим оформлением и программой.</p>
+                        <div class="service-price">от 20 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <!-- Услуга 6 -->
+                <div class="service-card" data-category="wedding">
+                    <div class="service-image">
+                        <img src="https://i.pinimg.com/736x/e3/09/e7/e309e7e393f5a39eadc6953311df5e84.jpg" alt="Выездная регистрация" class="active">
+                        <img src="https://avatars.mds.yandex.net/i?id=a33be360222581bda14251a9ac865b2b_l-5233251-images-thumbs&n=13" alt="Выездная регистрация">
+                        <img src="https://avatars.mds.yandex.net/i?id=a155110167f8c75624aa9265bac7e55a_l-5810659-images-thumbs&n=13" alt="Выездная регистрация">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-category">Свадьбы</span>
+                        <h3>Выездная регистрация</h3>
+                        <p>Организация романтической выездной регистрации в живописном месте с полным сопровождением и хорошей атмосферой.</p>
+                        <div class="service-price">от 30 000 руб.</div>
+                        <a href="#" class="btn">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Нижняя сноска -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Агентство Праздников</h3>
+                    <p>Организация незабываемых мероприятий с 2025 года</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Услуги</h3>
+                    <ul>
+                        <li><a href="#">Дни рождения</a></li>
+                        <li><a href="#">Свадьбы</a></li>
+                        <li><a href="#">Корпоративы</a></li>
+                        <li><a href="#">Детские праздники</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Телефон: +7 (000) 000-00-00</li>
+                        <li>Email: info@prazdnik.ru</li>
+                        <li>Адрес: г. Энгельс, ул. Христа , д. 7</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Агентство Праздников. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Стрелочки -->
+    <div class="scroll-arrows">
+        <button class="scroll-btn hidden" id="scrollToTop" onclick="scrollToTop()" title="Наверх">
+            ↑
+        </button>
+        <button class="scroll-btn" id="scrollToBottom" onclick="scrollToBottom()" title="Вниз">
+            ↓
+        </button>
+    </div>
+</body>
+</html>
